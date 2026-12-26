@@ -42,6 +42,10 @@
     <p>Count: <span id="count">0</span></p>
     <button id="count-button">Count click</button>
     <script>
+  document.getElementById("change-message").addEventListener("click", function () {
+    document.getElementById("message").textContent = "It works! I used JavaScript.";
+  });
+
   let count = 0;
 
   document.getElementById("count-button").addEventListener("click", function () {
@@ -49,10 +53,5 @@
     document.getElementById("count").textContent = count;
   });
 </script>
-    <script>
-  document.getElementById("change-message").addEventListener("click", function () {
-    document.getElementById("message").textContent = "It works! I used JavaScript.";
-  });
-   </script>
   </body>
 </html>
