@@ -48,17 +48,21 @@
     document.getElementById("message").textContent = "It works! I used JavaScript.";
   });
 
+      
   let count = 0;
 
   document.getElementById("count-button").addEventListener("click", function () {
     count = count + 1;
     document.getElementById("count").textContent = count;
   });
+
+      
       function resetCount() {
   count = 0;
   document.getElementById("count").textContent = count;
 }
 
+      
 document.getElementById("reset-button").addEventListener("click", resetCount);
       
 </script>
