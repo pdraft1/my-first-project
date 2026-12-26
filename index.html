@@ -34,6 +34,14 @@
     <a href="https://github.com/pdraft1">Visit my GitHub profile</a>
     <p> My next goal is to learn HTML,CSS, and JavaScript. </p>
     <h2> About Me </h2> 
-    <p>Hi,I'm pdraft. I enjoy gardening</p>
+    <p>Hi,I'm pdraft. I enjoy gardening.</p>
+    <h2>My first JavaScript</h2>
+    <p id="message">Tap the button to change this message.</p>
+    <button id="change-message">Tap me</button>
+    <script>
+  document.getElementById("change-message").addEventListener("click", function () {
+    document.getElementById("message").textContent = "It works! I used JavaScript.";
+  });
+   </script>
   </body>
 </html>
