@@ -38,10 +38,20 @@
     <h2>My first JavaScript</h2>
     <p id="message">Tap the button to change this message.</p>
     <button id="change-message">Tap me</button>
+    <h2>Click counter</h2>
+    <p>Count: <span id="count">0</span></p>
+    <button id="count-button">Count click</button>
     <script>
   document.getElementById("change-message").addEventListener("click", function () {
     document.getElementById("message").textContent = "It works! I used JavaScript.";
   });
-   </script>
+
+  let count = 0;
+
+  document.getElementById("count-button").addEventListener("click", function () {
+    count = count + 1;
+    document.getElementById("count").textContent = count;
+  });
+</script>
   </body>
 </html>
